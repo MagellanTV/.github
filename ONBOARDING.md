@@ -139,7 +139,8 @@ branches cut after the caller lands pick it up on their own.
 ## 6. Branch naming
 
 Several repositories run a **Branch Naming Convention** ruleset that only
-permits `feature/`, `fix/`, `hotfix/` and `release/` prefixes. Anything else is
+permits `feature/`, `fix/`, `hotfix/` and `release/` prefixes, plus a few fixed
+names such as `develop` and `QA`. Anything else is
 rejected at push time:
 
 ```
@@ -193,7 +194,7 @@ Both are written out in `rulesets/`, derived from what `smart-tv` already runs:
 
 | File | What it does |
 |---|---|
-| `rulesets/org-branch-naming.json` | Restrict creations on `~ALL` except `feature/*`, `fix/*`, `hotfix/*`, `release/*` and the default-branch names in use (`main`, `master`, `develop`, `legacy`, `legacy-develop`) |
+| `rulesets/org-branch-naming.json` | Restrict creations on `~ALL` except `feature/*`, `fix/*`, `hotfix/*`, `release/*`, the default-branch names in use (`main`, `master`, `develop`, `legacy`, `legacy-develop`) and the `QA` branch |
 | `rulesets/org-pr-approvals.json` | On `~DEFAULT_BRANCH`, `main` and `master`: restrict deletions, block force pushes, require a PR with 1 approval, code-owner review, last-push approval and thread resolution. Merge, squash and rebase are all allowed |
 | `rulesets/org-release-protection.json` | On `refs/heads/release/*`: restrict deletions and block force pushes. No pull request is required, so anyone with write access can push to a release branch directly (see below) |
 | `rulesets/org-develop-protection.json` | On `refs/heads/develop`: restrict deletions and block force pushes. Direct pushes are allowed. Where `develop` is the default branch, `PR Approvals` applies as well |

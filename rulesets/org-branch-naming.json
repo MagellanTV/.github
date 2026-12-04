@@ -24,7 +24,8 @@
         "refs/heads/master",
         "refs/heads/develop",
         "refs/heads/legacy",
-        "refs/heads/legacy-develop"
+        "refs/heads/legacy-develop",
+        "refs/heads/QA"
       ]
     }
   },
